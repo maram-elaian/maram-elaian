@@ -1,4 +1,3 @@
-
 name: Update GitHub Stats Cards
 
 on:
@@ -21,7 +20,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=EFE4CE&title_color=2E1F16&text_color=2E1F16&icon_color=8A5A3B&rank_icon=github
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=050505&title_color=F5F5F5&text_color=F5F5F5&icon_color=F5F5F5&ring_color=F5F5F5&rank_icon=github
           path: assets/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
@@ -29,7 +28,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&bg_color=EFE4CE&title_color=2E1F16&text_color=2E1F16
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&bg_color=050505&title_color=F5F5F5&text_color=F5F5F5
           path: assets/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
